@@ -3,7 +3,7 @@
 Giữ đúng bốn mục dưới đây. Mỗi mục cần ít nhất 80 ký tự văn xuôi. Bảng, tiêu đề và dòng gợi ý không được tính. Thay các dấu `…` ở chỗ cần điền.
 
 Mã số: 2A202603094
-Link fork GitHub: https://github.com/nguyenthithuyan091005-svg/-K5-L2-DAY18-NguyenThiThuyAn-2A202603094-DomainGapAugmentation
+Link fork GitHub: https://github.com/nguyenthithuyan091005-svg/K5-L2-DAY18-NguyenThiThuyAn-2A202603094-DomainGapAugmentation
 Nơi train và thiết bị (CPU/GPU): Máy cá nhân MacBook chip Apple M2, train bằng GPU tích hợp qua MPS (ultralytics 8.4.214).
 
 ## 1. Dữ liệu và rà nhãn
