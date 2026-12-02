@@ -1,0 +1,19 @@
+{
+  "note": "Từ thu5, dán thêm người và xe cắt từ simulator vào ảnh thật (nâng cao) vì AP50 person còn thấp.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "real",
+    "paste_person": 3,
+    "paste_car": 2
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

@@ -1,0 +1,85 @@
+{
+  "name": "thu13",
+  "seed": 0,
+  "config": {
+    "note": "Từ thu10, freeze 22 tầng để giữ kiến thức car/person đã học sẵn, tránh khớp quá mức với synth.",
+    "real": 1,
+    "synth": {
+      "count": 200
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {
+      "copies": 1,
+      "apply_to": "real",
+      "paste_person": 3,
+      "paste_car": 2
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 22
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 200,
+    "augmented": 30
+  },
+  "device": "mps",
+  "train_seconds": 114,
+  "labels": "b74ddd736de3",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 23,
+        "tp": 11,
+        "fp": 10,
+        "ap50": 45.2,
+        "recall": 47.8,
+        "precision": 52.4
+      },
+      "car": {
+        "support": 103,
+        "tp": 66,
+        "fp": 15,
+        "ap50": 74.5,
+        "recall": 64.1,
+        "precision": 81.5
+      },
+      "all": {
+        "support": 126,
+        "tp": 77,
+        "fp": 25,
+        "ap50": 59.9,
+        "recall": 61.1,
+        "precision": 75.5
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 0,
+        "ap50": 99.5,
+        "recall": 95.5,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 0,
+        "ap50": 99.8,
+        "recall": 97.9,
+        "precision": 100.0
+      }
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "name": "thu12",
+  "seed": 0,
+  "config": {
+    "note": "Từ thu10, tăng imgsz lên 640 để model nhìn rõ xe và người nhỏ ở xa.",
+    "real": 1,
+    "synth": {
+      "count": 200
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {
+      "copies": 1,
+      "apply_to": "real",
+      "paste_person": 3,
+      "paste_car": 2
+    },
+    "iterations": 400,
+    "imgsz": 640,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 200,
+    "augmented": 30
+  },
+  "device": "mps",
+  "train_seconds": 179,
+  "labels": "b74ddd736de3",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 23,
+        "tp": 14,
+        "fp": 15,
+        "ap50": 54.2,
+        "recall": 60.9,
+        "precision": 48.3
+      },
+      "car": {
+        "support": 103,
+        "tp": 75,
+        "fp": 18,
+        "ap50": 81.2,
+        "recall": 72.8,
+        "precision": 80.6
+      },
+      "all": {
+        "support": 126,
+        "tp": 89,
+        "fp": 33,
+        "ap50": 67.7,
+        "recall": 70.6,
+        "precision": 73.0
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 96.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 1,
+        "ap50": 99.6,
+        "recall": 100.0,
+        "precision": 95.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 2,
+        "ap50": 99.8,
+        "recall": 100.0,
+        "precision": 96.0
+      }
+    }
+  }
+}

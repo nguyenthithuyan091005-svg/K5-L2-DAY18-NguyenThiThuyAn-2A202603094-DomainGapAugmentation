@@ -1,0 +1,19 @@
+{
+  "note": "Gộp hai thay đổi có ích: imgsz 640 (thu12) và freeze 22 (thu13).",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "real",
+    "paste_person": 3,
+    "paste_car": 2
+  },
+  "iterations": 400,
+  "imgsz": 640,
+  "freeze": 22
+}

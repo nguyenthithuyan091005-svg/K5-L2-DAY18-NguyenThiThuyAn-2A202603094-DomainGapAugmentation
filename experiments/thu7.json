@@ -1,0 +1,18 @@
+{
+  "note": "Từ thu5, đổi màu ảnh synth theo ảnh thật bằng FDA (nâng cao) để thu hẹp domain gap về màu sắc.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "synth",
+    "style": "fda"
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

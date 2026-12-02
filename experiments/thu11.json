@@ -1,0 +1,14 @@
+{
+  "note": "Từ thu5, tăng iterations từ 400 lên 800 xem model có đang học chưa đủ không.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {},
+  "iterations": 800,
+  "imgsz": 480,
+  "freeze": 10
+}

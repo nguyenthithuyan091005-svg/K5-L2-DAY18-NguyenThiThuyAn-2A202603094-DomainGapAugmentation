@@ -1,0 +1,19 @@
+{
+  "note": "Từ thu10, tăng imgsz lên 640 để model nhìn rõ xe và người nhỏ ở xa.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "real",
+    "paste_person": 3,
+    "paste_car": 2
+  },
+  "iterations": 400,
+  "imgsz": 640,
+  "freeze": 10
+}

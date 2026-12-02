@@ -1,0 +1,85 @@
+{
+  "name": "thu15",
+  "seed": 0,
+  "config": {
+    "note": "Từ thu10, giảm iterations còn 250 vì 800 bước đã làm giảm điểm, có thể 400 cũng hơi nhiều.",
+    "real": 1,
+    "synth": {
+      "count": 200
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {
+      "copies": 1,
+      "apply_to": "real",
+      "paste_person": 3,
+      "paste_car": 2
+    },
+    "iterations": 250,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 200,
+    "augmented": 30
+  },
+  "device": "mps",
+  "train_seconds": 84,
+  "labels": "b74ddd736de3",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 23,
+        "tp": 12,
+        "fp": 10,
+        "ap50": 38.0,
+        "recall": 52.2,
+        "precision": 54.5
+      },
+      "car": {
+        "support": 103,
+        "tp": 61,
+        "fp": 22,
+        "ap50": 70.9,
+        "recall": 59.2,
+        "precision": 73.5
+      },
+      "all": {
+        "support": 126,
+        "tp": 73,
+        "fp": 32,
+        "ap50": 54.5,
+        "recall": 57.9,
+        "precision": 69.5
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 96.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 98.0
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "note": "Từ thu10, chỉ lấy synth có ít nhất 1 xe (231 ảnh) vì ảnh thật luôn có nhiều xe, còn một nửa ảnh synth chỉ có người.",
+  "real": 1,
+  "synth": {
+    "count": 200,
+    "min_car": 1
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "real",
+    "paste_person": 3,
+    "paste_car": 2
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

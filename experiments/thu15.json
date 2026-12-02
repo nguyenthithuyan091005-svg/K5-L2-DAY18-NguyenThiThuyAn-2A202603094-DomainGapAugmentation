@@ -1,0 +1,19 @@
+{
+  "note": "Từ thu10, giảm iterations còn 250 vì 800 bước đã làm giảm điểm, có thể 400 cũng hơi nhiều.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "real",
+    "paste_person": 3,
+    "paste_car": 2
+  },
+  "iterations": 250,
+  "imgsz": 480,
+  "freeze": 10
+}

@@ -1,0 +1,19 @@
+{
+  "note": "Chạy lại thu10 với seed 1 vì thu10 chỉ hơn thu5 0.5 điểm, có thể là nhiễu.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "real",
+    "paste_person": 3,
+    "paste_car": 2
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

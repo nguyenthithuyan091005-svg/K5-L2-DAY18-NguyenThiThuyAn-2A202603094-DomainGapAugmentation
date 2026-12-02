@@ -1,0 +1,13 @@
+{
+  "note": "Từ thu1, chỉ lấy synth ban ngày (night=0) vì 30 ảnh thật đều chụp ban ngày.",
+  "real": 1,
+  "synth": {
+    "count": 200,
+    "night": 0
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

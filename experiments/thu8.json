@@ -1,0 +1,15 @@
+{
+  "note": "Từ thu5, bật mosaic (nâng cao) để model thấy nhiều vật nhỏ và bối cảnh trộn trong một ảnh.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "mosaic": 1.0
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

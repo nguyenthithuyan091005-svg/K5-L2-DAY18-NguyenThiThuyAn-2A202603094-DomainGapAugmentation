@@ -1,0 +1,79 @@
+{
+  "name": "thu3",
+  "seed": 0,
+  "config": {
+    "note": "Từ thu1, chỉ lấy synth ban ngày (night=0) vì 30 ảnh thật đều chụp ban ngày.",
+    "real": 1,
+    "synth": {
+      "count": 200,
+      "night": 0
+    },
+    "augment": {},
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 200,
+    "augmented": 0
+  },
+  "device": "mps",
+  "train_seconds": 116,
+  "labels": "b74ddd736de3",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 23,
+        "tp": 7,
+        "fp": 9,
+        "ap50": 30.7,
+        "recall": 30.4,
+        "precision": 43.8
+      },
+      "car": {
+        "support": 103,
+        "tp": 63,
+        "fp": 13,
+        "ap50": 70.1,
+        "recall": 61.2,
+        "precision": 82.9
+      },
+      "all": {
+        "support": 126,
+        "tp": 70,
+        "fp": 22,
+        "ap50": 50.4,
+        "recall": 55.6,
+        "precision": 76.1
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 95.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 98.0
+      }
+    }
+  }
+}

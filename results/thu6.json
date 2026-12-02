@@ -1,0 +1,78 @@
+{
+  "name": "thu6",
+  "seed": 0,
+  "config": {
+    "note": "Từ thu1, lặp ảnh thật 3 lần để ảnh thật không bị 200 ảnh synth lấn át.",
+    "real": 3,
+    "synth": {
+      "count": 200
+    },
+    "augment": {},
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 200,
+    "augmented": 0
+  },
+  "device": "mps",
+  "train_seconds": 116,
+  "labels": "b74ddd736de3",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 23,
+        "tp": 10,
+        "fp": 10,
+        "ap50": 33.2,
+        "recall": 43.5,
+        "precision": 50.0
+      },
+      "car": {
+        "support": 103,
+        "tp": 65,
+        "fp": 18,
+        "ap50": 68.6,
+        "recall": 63.1,
+        "precision": 78.3
+      },
+      "all": {
+        "support": 126,
+        "tp": 75,
+        "fp": 28,
+        "ap50": 50.9,
+        "recall": 59.5,
+        "precision": 72.8
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 95.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 98.0
+      }
+    }
+  }
+}

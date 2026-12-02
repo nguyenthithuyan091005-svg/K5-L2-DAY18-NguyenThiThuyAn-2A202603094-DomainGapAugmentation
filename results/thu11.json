@@ -1,0 +1,80 @@
+{
+  "name": "thu11",
+  "seed": 0,
+  "config": {
+    "note": "Từ thu5, tăng iterations từ 400 lên 800 xem model có đang học chưa đủ không.",
+    "real": 1,
+    "synth": {
+      "count": 200
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {},
+    "iterations": 800,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 200,
+    "augmented": 0
+  },
+  "device": "mps",
+  "train_seconds": 224,
+  "labels": "b74ddd736de3",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 23,
+        "tp": 9,
+        "fp": 12,
+        "ap50": 26.1,
+        "recall": 39.1,
+        "precision": 42.9
+      },
+      "car": {
+        "support": 103,
+        "tp": 62,
+        "fp": 13,
+        "ap50": 70.7,
+        "recall": 60.2,
+        "precision": 82.7
+      },
+      "all": {
+        "support": 126,
+        "tp": 71,
+        "fp": 25,
+        "ap50": 48.4,
+        "recall": 56.3,
+        "precision": 74.0
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 96.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 98.0
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "note": "Chạy lại thu17 với seed 1 để so trung bình hai seed với thu12.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "real",
+    "paste_person": 3,
+    "paste_car": 2
+  },
+  "iterations": 400,
+  "imgsz": 640,
+  "freeze": 22
+}

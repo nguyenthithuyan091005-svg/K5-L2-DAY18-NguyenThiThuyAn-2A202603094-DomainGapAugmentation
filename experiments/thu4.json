@@ -1,0 +1,12 @@
+{
+  "note": "Từ thu1, tăng synth lên 400 vì 200 đã tốt hơn 100; xem thêm nữa có tăng tiếp không.",
+  "real": 1,
+  "synth": {
+    "count": 400
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

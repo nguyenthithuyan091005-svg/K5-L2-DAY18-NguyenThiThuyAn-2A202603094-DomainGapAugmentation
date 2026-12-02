@@ -1,0 +1,12 @@
+{
+  "note": "Từ thu1, lặp ảnh thật 3 lần để ảnh thật không bị 200 ảnh synth lấn át.",
+  "real": 3,
+  "synth": {
+    "count": 200
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
